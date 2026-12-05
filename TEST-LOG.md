@@ -13,13 +13,13 @@ LabSelfCheckTest: 8/ 8 passed. If any failed, write the test name and what you t
 
 | # | Test | Input or change | Expected result | Actual result | Pass? |
 |---|------|-----------------|-----------------|---------------|-------|
-| 1 | Valid input | Campus Tech Expo, 40 | Details: Campus Tech Expo · Seats: 40 · National University Manila | | |
-| 2 | Zero seats | Campus Tech Expo, 0 | Seats: 0 | | |
-| 3 | Blank title | (spaces), 40 | Error on title, stays on form | | |
-| 4 | Blank seats | Campus Tech Expo, (blank) | Error on seats, stays on form | | |
-| 5 | Too large | Campus Tech Expo, 2147483648 | Error on seats, stays on form | | |
-| 6 | Missing data | SEATS and VENUE putExtra lines commented out | Seats unavailable · Venue unavailable · map button disabled | | |
-| 7 | Map handoff | Tap Open venue in Maps | Map app opens, or "No map app available." and the screen stays open | | |
+| 1 | Valid input | Campus Tech Expo, 40 | Details: Campus Tech Expo · Seats: 40 · National University Manila | | ✓|
+| 2 | Zero seats | Campus Tech Expo, 0 | Seats: 0 | |✓ |
+| 3 | Blank title | (spaces), 40 | Error on title, stays on form | | ✓|
+| 4 | Blank seats | Campus Tech Expo, (blank) | Error on seats, stays on form | | ✓|
+| 5 | Too large | Campus Tech Expo, 2147483648 | Error on seats, stays on form | | ✓|
+| 6 | Missing data | SEATS and VENUE putExtra lines commented out | Seats unavailable · Venue unavailable · map button disabled | | ✓|
+| 7 | Map handoff | Tap Open venue in Maps | Map app opens, or "No map app available." and the screen stays open | | ✓|
 
 Screenshots attached (file names): EventDetails.png, IntentKeys.png, LabSelfCheck, MainActivity, Test1, Test2, Test3, Test4, Test5, Test6, Test7
 
