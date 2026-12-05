@@ -21,7 +21,8 @@ LabSelfCheckTest: 8/ 8 passed. If any failed, write the test name and what you t
 | 6 | Missing data | SEATS and VENUE putExtra lines commented out | Seats unavailable · Venue unavailable · map button disabled | | |
 | 7 | Map handoff | Tap Open venue in Maps | Map app opens, or "No map app available." and the screen stays open | | |
 
-Screenshots attached (file names): EventDetails.png, IntentKeys.png, LabSelfCheck, MainActivity
+Screenshots attached (file names): EventDetails.png, IntentKeys.png, LabSelfCheck, MainActivity, Test1, Test2, Test3, Test4, Test5, Test6, Test7
+
 
 ## Reflection (3–5 sentences)
 
